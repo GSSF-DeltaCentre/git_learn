@@ -1,10 +1,10 @@
 #include <stdio.h>
 
-void greet() {
+void greet_new() {
     printf("Greetings from the C17 standard!\n");
 }
 
 int main() {
-    greet();
+    greet_new();
     return 0;
 }
